@@ -27,6 +27,5 @@ for i in dataset:
     count += 1
     books_file.write(str(count) + ')' + author + ' : ' + title + '\n')
     total += size
-    
 books_file.close()
 corpus_file.close()
