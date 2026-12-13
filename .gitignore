@@ -1,0 +1,6 @@
+*.db
+*.sqlite
+*.db-journal
+corpus*.txt
+.venv/
+__pycache__/
